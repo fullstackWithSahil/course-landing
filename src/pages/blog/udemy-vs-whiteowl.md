@@ -2,9 +2,9 @@
 layout: ../../layouts/BlogLayout.astro
 title: "Udemy vs Whiteowl"
 date: "2025-11-7"
-excerpt: "This is a detailed blog camparing features and positioning of Udemy and Whiteowl"
+excerpt: "This is a detailed blog comparing features and positioning of Udemy and Whiteowl"
 ---
-![Udemy vs Whiteowl](https://assets.trywhiteowl.com/Udemy-VS-buisnesstools.png)
+![Udemy vs Whiteowl](https://assets.trywhiteowl.com/udemy-vs-whiteowl.png)
 
 # Philosophy
 

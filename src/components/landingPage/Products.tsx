@@ -6,193 +6,172 @@ import {
     CardHeader,
     CardTitle,
 } from "../ui/card";
+
 import { BookOpen, Package, Users } from "lucide-react";
+
+const products = [
+    {
+        title: "Online Courses",
+        description:
+            "Create engaging, video-based courses with interactive content that keeps students coming back.",
+        icon: BookOpen,
+        features: [
+            "Unlimited video hosting with adaptive streaming",
+            "Quizzes, assignments, and certificates",
+            "Drip content scheduling for perfect pacing",
+            "Student progress tracking and analytics",
+        ],
+        href: "/courses",
+        buttonText: "Start Creating Courses",
+        styles: {
+            card: "hover:border-indigo-400",
+            iconContainer:
+                "bg-indigo-100 group-hover:bg-indigo-500",
+            icon: "text-indigo-600 group-hover:text-white",
+            bullet: "marker:text-indigo-600",
+            button: "bg-indigo-600 hover:bg-indigo-700",
+        },
+    },
+    {
+        title: "Digital Products",
+        description:
+            "Sell ebooks, templates, guides, and downloadable resources with instant delivery.",
+        icon: Package,
+        features: [
+            "Secure file hosting and instant downloads",
+            "Product bundles and upsell funnels",
+            "License key generation for software",
+            "Automatic updates for versioned content",
+        ],
+        href: "/digital-products",
+        buttonText: "Launch Digital Products",
+        styles: {
+            card: "hover:border-purple-400",
+            iconContainer:
+                "bg-purple-100 group-hover:bg-purple-500",
+            icon: "text-purple-600 group-hover:text-white",
+            bullet: "marker:text-purple-600",
+            button: "bg-purple-600 hover:bg-purple-700",
+        },
+    },
+    {
+        title: "Communities",
+        description:
+            "Build membership sites and private communities where your audience can connect and grow.",
+        icon: Users,
+        features: [
+            "Discussion forums and member directories",
+            "Tiered membership levels and recurring billing",
+            "Live events and exclusive content feeds",
+            "Email automation & marketing funnels",
+            "Affiliate program & discount coupons",
+        ],
+        href: "/communities",
+        buttonText: "Build Your Community",
+        styles: {
+            card: "hover:border-teal-400",
+            iconContainer:
+                "bg-teal-100 group-hover:bg-teal-500",
+            icon: "text-teal-600 group-hover:text-white",
+            bullet: "marker:text-teal-600",
+            button: "bg-teal-600 hover:bg-teal-700",
+        },
+    },
+];
 
 export default function Products() {
     return (
-        <div className="py-24 px-6 bg-gradient-to-b from-slate-50 to-white">
-            <div className="max-w-7xl mx-auto">
-                <div className="text-center mb-16">
-                    <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+        <section className="bg-gradient-to-b from-slate-50 to-white px-4 py-16 sm:px-6 md:py-24">
+            <div className="mx-auto max-w-7xl">
+
+                {/* Section Heading */}
+                <div className="mx-auto mb-12 max-w-3xl text-center md:mb-16">
+                    <h2 className="mb-4 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl lg:text-5xl">
                         Everything You Need to{" "}
                         <span className="text-indigo-600">
                             Monetize Your Expertise
                         </span>
                     </h2>
-                    <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-                        From online courses to digital products and thriving
-                        communities—launch, manage, and scale your business all
-                        in one place.
+
+                    <p className="mx-auto max-w-2xl text-lg leading-relaxed text-slate-600 md:text-xl">
+                        From online courses to digital products and
+                        thriving communities—launch, manage, and
+                        scale your business all in one place.
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-3 gap-8">
-                    {/* Courses Card */}
-                    <Card className="border-2 border-slate-200 hover:border-indigo-400 hover:shadow-xl transition-all duration-300 bg-white overflow-hidden group">
-                        <CardHeader className="pb-4">
-                            <div className="w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-indigo-500 transition-colors duration-300">
-                                <BookOpen className="w-8 h-8 text-indigo-600 group-hover:text-white transition-colors duration-300" />
-                            </div>
-                            <CardTitle className="text-2xl font-bold text-slate-900">
-                                Online Courses
-                            </CardTitle>
-                            <CardDescription className="text-slate-600 text-base">
-                                Create engaging, video-based courses with
-                                interactive content that keeps students coming
-                                back.
-                            </CardDescription>
-                        </CardHeader>
-                        <CardContent className="space-y-3 text-slate-700">
-                            <div className="flex items-start space-x-2">
-                                <span className="text-indigo-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>
-                                    Unlimited video hosting with adaptive
-                                    streaming
-                                </p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-indigo-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Quizzes, assignments, and certificates</p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-indigo-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>
-                                    Drip content scheduling for perfect pacing
-                                </p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-indigo-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Student progress tracking and analytics</p>
-                            </div>
-                        </CardContent>
-                        <CardFooter className="pt-6">
-                            <a
-                                href={"/courses"}
-                                className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200"
-                            >
-                                Start Creating Courses
-                            </a>
-                        </CardFooter>
-                    </Card>
+                {/* Product Cards */}
+                <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+                    {products.map((product) => {
+                        const Icon = product.icon;
 
-                    {/* Digital Products Card */}
-                    <Card className="border-2 border-slate-200 hover:border-purple-400 hover:shadow-xl transition-all duration-300 bg-white overflow-hidden group">
-                        <CardHeader className="pb-4">
-                            <div className="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-purple-500 transition-colors duration-300">
-                                <Package className="w-8 h-8 text-purple-600 group-hover:text-white transition-colors duration-300" />
-                            </div>
-                            <CardTitle className="text-2xl font-bold text-slate-900">
-                                Digital Products(coming soon)
-                            </CardTitle>
-                            <CardDescription className="text-slate-600 text-base">
-                                Sell ebooks, templates, guides, and downloadable
-                                resources with instant delivery.
-                            </CardDescription>
-                        </CardHeader>
-                        <CardContent className="space-y-3 text-slate-700">
-                            <div className="flex items-start space-x-2">
-                                <span className="text-purple-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Secure file hosting and instant downloads</p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-purple-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Product bundles and upsell funnels</p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-purple-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>License key generation for software</p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-purple-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Automatic updates for versioned content</p>
-                            </div>
-                        </CardContent>
-                        <CardFooter className="pt-6">
-                            <a
-                                href={"/digital-products"}
-                                className="w-full bg-purple-600 hover:bg-purple-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200"
+                        return (
+                            <Card
+                                key={product.title}
+                                className={`group flex h-full flex-col overflow-hidden border-2 border-slate-200 bg-white transition-all duration-300 hover:shadow-xl ${product.styles.card}`}
                             >
-                                Launch Digital Products
-                            </a>
-                        </CardFooter>
-                    </Card>
+                                <CardHeader className="pb-4">
 
-                    {/* Communities Card */}
-                    <Card className="border-2 border-slate-200 hover:border-teal-400 hover:shadow-xl transition-all duration-300 bg-white overflow-hidden group">
-                        <CardHeader className="pb-4">
-                            <div className="w-16 h-16 bg-teal-100 rounded-2xl flex items-center justify-center mb-4 group-hover:bg-teal-500 transition-colors duration-300">
-                                <Users className="w-8 h-8 text-teal-600 group-hover:text-white transition-colors duration-300" />
-                            </div>
-                            <CardTitle className="text-2xl font-bold text-slate-900">
-                                Communities
-                            </CardTitle>
-                            <CardDescription className="text-slate-600 text-base">
-                                Build membership sites and private communities
-                                where your audience can connect and grow.
-                            </CardDescription>
-                        </CardHeader>
-                        <CardContent className="space-y-3 text-slate-700">
-                            <div className="flex items-start space-x-2">
-                                <span className="text-teal-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Discussion forums and member directories</p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-teal-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>
-                                    Tiered membership levels and recurring
-                                    billing
-                                </p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-teal-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Live events and exclusive content feeds</p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-teal-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Email automation & marketing funnels</p>
-                            </div>
-                            <div className="flex items-start space-x-2">
-                                <span className="text-teal-600 font-bold mt-1">
-                                    •
-                                </span>
-                                <p>Affiliate program & discount coupons</p>
-                            </div>
-                        </CardContent>
-                        <CardFooter className="pt-6">
-                            <a
-                                href={"/communities"}
-                                className="w-full bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200"
-                            >
-                                Build Your Community
-                            </a>
-                        </CardFooter>
-                    </Card>
+                                    {/* Product Icon */}
+                                    <div
+                                        className={`mb-4 flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl transition-colors duration-300 ${product.styles.iconContainer}`}
+                                    >
+                                        <Icon
+                                            className={`h-8 w-8 transition-colors duration-300 ${product.styles.icon}`}
+                                        />
+                                    </div>
+
+                                    {/* Product Title */}
+                                    <div className="flex flex-wrap items-center gap-2">
+                                        <CardTitle className="text-2xl font-bold text-slate-900">
+                                            {product.title}
+                                        </CardTitle>
+
+                                        {product.comingSoon && (
+                                            <span className="rounded-full bg-purple-100 px-2.5 py-1 text-xs font-medium text-purple-700">
+                                                Coming soon
+                                            </span>
+                                        )}
+                                    </div>
+
+                                    {/* Product Description */}
+                                    <CardDescription className="min-h-0 text-base leading-relaxed text-slate-600 lg:min-h-[96px]">
+                                        {product.description}
+                                    </CardDescription>
+                                </CardHeader>
+
+                                {/* Product Features */}
+                                <CardContent className="flex-1 text-slate-700">
+                                    <ul
+                                        className={`list-outside list-disc space-y-3 pl-5 text-left ${product.styles.bullet}`}
+                                    >
+                                        {product.features.map(
+                                            (feature) => (
+                                                <li
+                                                    key={feature}
+                                                    className="pl-1 leading-relaxed"
+                                                >
+                                                    {feature}
+                                                </li>
+                                            )
+                                        )}
+                                    </ul>
+                                </CardContent>
+
+                                {/* CTA Button */}
+                                <CardFooter className="mt-auto pt-6">
+                                    <a
+                                        href={product.href}
+                                        className={`flex w-full items-center justify-center rounded-lg px-4 py-3 text-center font-semibold text-white transition-colors duration-200 ${product.styles.button}`}
+                                    >
+                                        {product.buttonText}
+                                    </a>
+                                </CardFooter>
+                            </Card>
+                        );
+                    })}
                 </div>
             </div>
-        </div>
+        </section>
     );
 }

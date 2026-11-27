@@ -95,6 +95,6 @@ const faqs = [
     {
         question:
             "How do I ensure my online course is professional and looks good?",
-        answer: "We provide you with a personal web designer during the onboarding who will designe you a web designe according to your personal taste",
+        answer: "We provide you with a personal web designer during the onboarding who will designe you a web design according to your personal taste",
     },
 ];

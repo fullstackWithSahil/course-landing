@@ -89,7 +89,7 @@ export default function PricingCard({
 			</ul>
 			<div className="pb-2 sm:pt-4 space-y-3">
 			<a
-                href="https://buisnesstools.com/onboarding"
+                href="https://app.trywhiteowl.com/onboarding"
                 className={`w-full flex items-center justify-center cursor-pointer py-3 rounded-lg font-semibold text-lg transition ${
                     highlighted
                     ? "bg-white text-blue-600 hover:bg-gray-100"

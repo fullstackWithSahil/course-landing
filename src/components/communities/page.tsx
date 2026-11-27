@@ -69,7 +69,7 @@ export default function CommunitiesPage() {
                             <strong>Your community deserves better.</strong>
                         </p>
                         <p className="text-lg leading-relaxed">
-                            With Whitewowl, you get a branded community
+                            With Whiteowl, you get a branded community
                             platform that you own and control—where members
                             actually want to spend time.
                         </p>

@@ -4,7 +4,7 @@ const plans = [
     {
         name: "Basic",
         description: "Get started with the essentials",
-        price: "$60/month",
+        price: "$70/month",
     },
     {
         name: "Pro",
@@ -131,7 +131,7 @@ export default function FeaturesTable() {
                                 <th
                                     key={plan.name}
                                     className={`w-[21.6%] p-5 text-center ${
-                                        plan.popular ? "bg-primary/[0.04]" : ""
+                                        plan.popular ? "bg-blue-100" : ""
                                     }`}
                                 >
                                     {plan.popular && (
@@ -161,7 +161,7 @@ export default function FeaturesTable() {
                                 <tr key={section.title}>
                                     <td
                                         colSpan={4}
-                                        className="border-y bg-muted/50 px-5 py-4"
+                                        className="border-y bg-blue-300 px-5 py-4"
                                     >
                                         <div className="font-semibold text-sm">
                                             {section.title}
@@ -188,7 +188,7 @@ export default function FeaturesTable() {
                                                     key={index}
                                                     className={`px-5 py-3.5 text-center ${
                                                         index === 1
-                                                            ? "bg-primary/[0.025]"
+                                                            ? "bg-blue-100"
                                                             : ""
                                                     }`}
                                                 >

@@ -75,7 +75,7 @@ export default function DigitalProductsPage() {
                             </strong>
                         </p>
                         <p className="text-lg leading-relaxed">
-                            With Whitewowl, you get secure file hosting,
+                            With Whiteowl, you get secure file hosting,
                             instant delivery, and complete sales management—all
                             in one professional platform.
                         </p>
@@ -276,60 +276,69 @@ export default function DigitalProductsPage() {
             </section>
 
             {/* Product Management */}
-            <section className="py-20 px-6 bg-slate-50">
-                <div className="max-w-6xl mx-auto">
-                    <div className="grid lg:grid-cols-2 gap-16 items-center">
-                        <div>
-                            <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+            <section className="bg-slate-50 py-12 md:py-20 lg:py-24">
+                <div className="mx-auto max-w-7xl px-6 lg:px-8">
+                    <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-3 lg:gap-12">
+            
+                        {/* Content */}
+                        <div className="lg:col-span-1">
+                            <h2 className="mb-6 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl lg:text-5xl">
                                 Simple Product Management
                             </h2>
-                            <p className="text-xl text-slate-700 mb-8 leading-relaxed">
+            
+                            <p className="mb-8 text-lg leading-relaxed text-slate-600">
                                 Upload, organize, and manage your digital
                                 products with an intuitive dashboard.
                             </p>
-
+            
                             <div className="space-y-6">
-                                <div className="flex items-start space-x-4">
-                                    <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center shrink-0">
-                                        <Upload className="w-6 h-6 text-purple-600" />
+                                {/* File Upload */}
+                                <div className="flex items-start gap-4">
+                                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-purple-100">
+                                        <Upload className="h-6 w-6 text-purple-600" />
                                     </div>
+            
                                     <div>
-                                        <h3 className="text-lg font-bold text-slate-900 mb-1">
+                                        <h3 className="mb-1 text-lg font-semibold text-slate-900">
                                             Easy File Upload
                                         </h3>
-                                        <p className="text-slate-600">
-                                            Drag and drop files of any size.
+                                        <p className="leading-relaxed text-slate-600">
+                                            Easily drag and drop your files.
                                             Support for PDFs, ZIPs, videos,
                                             audio, and more.
                                         </p>
                                     </div>
                                 </div>
-
-                                <div className="flex items-start space-x-4">
-                                    <div className="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center shrink-0">
-                                        <Globe className="w-6 h-6 text-pink-600" />
+            
+                                {/* Product Pages */}
+                                <div className="flex items-start gap-4">
+                                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-pink-100">
+                                        <Globe className="h-6 w-6 text-pink-600" />
                                     </div>
+            
                                     <div>
-                                        <h3 className="text-lg font-bold text-slate-900 mb-1">
+                                        <h3 className="mb-1 text-lg font-semibold text-slate-900">
                                             Beautiful Product Pages
                                         </h3>
-                                        <p className="text-slate-600">
+                                        <p className="leading-relaxed text-slate-600">
                                             Showcase your products with stunning
                                             sales pages that convert visitors
                                             into customers.
                                         </p>
                                     </div>
                                 </div>
-
-                                <div className="flex items-start space-x-4">
-                                    <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center shrink-0">
-                                        <Shield className="w-6 h-6 text-indigo-600" />
+            
+                                {/* Access Control */}
+                                <div className="flex items-start gap-4">
+                                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-indigo-100">
+                                        <Shield className="h-6 w-6 text-indigo-600" />
                                     </div>
+            
                                     <div>
-                                        <h3 className="text-lg font-bold text-slate-900 mb-1">
+                                        <h3 className="mb-1 text-lg font-semibold text-slate-900">
                                             Access Control
                                         </h3>
-                                        <p className="text-slate-600">
+                                        <p className="leading-relaxed text-slate-600">
                                             Set download limits, expiration
                                             dates, and access restrictions to
                                             protect your products.
@@ -338,12 +347,18 @@ export default function DigitalProductsPage() {
                                 </div>
                             </div>
                         </div>
-
-                        <div className="bg-linear-to-br from-slate-800 to-slate-900 rounded-2xl p-8 aspect-square flex items-center justify-center">
-                            <p className="text-white/60 text-center">
-                                We are currently working on this product.
-                            </p>
+            
+                        {/* Dashboard Image */}
+                        <div className="min-w-0 lg:col-span-2">
+                            <img
+                                src="https://assets.trywhiteowl.com/landingpage/digital-products.png"
+                                alt="WhiteOwl digital product management dashboard"
+                                className="h-auto w-full rounded-xl object-contain"
+                                loading="lazy"
+                                decoding="async"
+                            />
                         </div>
+            
                     </div>
                 </div>
             </section>

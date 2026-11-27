@@ -43,9 +43,9 @@ export default function Footer() {
                         </ul>
                     </div>
                     <div>
-                        <h4 className="font-semibold text-white mb-4">
+                        <h3 className="text-xl font-bold text-white mb-4">
                             Product
-                        </h4>
+                        </h3>
                         <ul className="space-y-2">
                             <li>
                                 <a
@@ -82,7 +82,7 @@ export default function Footer() {
                         </ul>
                     </div>
                     <div>
-                        <h4 className="font-semibold text-white mb-4">
+                        <h4 className="text-xl font-bold text-white mb-4">
                             Support
                         </h4>
                         <ul className="space-y-2">

@@ -30,7 +30,7 @@ export default function Page() {
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                         <PricingCard
                             title="Basic"
-                            price="60"
+                            price="70"
                             features={[
                                 "5 products",
                                 "5 admins",
@@ -68,6 +68,9 @@ export default function Page() {
                                 "24/7 support",
                                 // "Multiple domains",
                                 "bring your own domain",
+                                  
+                                "Unlimited video size",
+                                "certificates",
                             ]}
                             isAnnual={isAnnualBilling}
                         />
