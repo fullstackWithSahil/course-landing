@@ -1,12 +1,10 @@
 ---
+import SiteLayout from "@/layouts/SiteLayout.astro";
 import type { MarkdownInstance } from "astro";
-import "@/styles/extra.css";
-import PublicNavbar from "@/components/landingPage/PublicNavbar";
-import Footer from "@/components/landingPage/Footer";
 
 interface Frontmatter {
     title?: string;
-    excerpt?: string;
+    description?: string;
     date?: string;
     category?: string;
     image?: string;
@@ -33,7 +31,7 @@ const getTitle = (blog: MarkdownInstance<Frontmatter>) => {
 
 const getDescription = (blog: MarkdownInstance<Frontmatter>) => {
     return (
-        blog.frontmatter?.excerpt ||
+        blog.frontmatter?.description ||
         "Read this article to learn more about building and growing your online business."
     );
 };
@@ -46,43 +44,33 @@ const sortedBlogs = blogs.sort(
 ---
 
 <!doctype html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width" />
-        <title>Blog | WhiteOwl</title>
-        <meta
-            name="description"
-            content="Insights, guides and resources for course creators and digital product businesses."
-        />
-    </head>
-
-    <body>
-        <PublicNavbar client:load />
+<SiteLayout title="Course Creation Guides and Comparisons | WhiteOwl" description="Compare course platforms and learn how to plan, price and launch an online course on your own website.">
         <main class="mx-5 my-5">
             <section class="blog-header">
                 <p class="eyebrow">WHITEOWL BLOG</p>
 
                 <h1>
-                    Learn. Build.
-                    <span>Grow.</span>
+                    Course creation <span>guides</span>
                 </h1>
 
                 <p class="intro">
-                    Practical guides, insights and strategies to help you build
-                    and grow your online business.
+                    Plan your first course, compare platforms and learn how to sell from your own website. Start with course creation if you’re shaping a syllabus, or read the pricing and platform comparisons if you’re ready to launch.
                 </p>
             </section>
 
             <section class="blog-grid">
                 {
                     sortedBlogs.map((blog) => (
-                        <a href={blog.url} class="blog-card">
+                        <a href={blog.url?.replace(/\/?$/, "/")} class="blog-card">
                             {blog.frontmatter?.image && (
                                 <img
                                     src={blog.frontmatter.image}
                                     alt={getTitle(blog)}
                                     class="blog-image"
+                                    loading="lazy"
+                                    decoding="async"
+                                    width="480"
+                                    height="270"
                                 />
                             )}
 
@@ -116,9 +104,7 @@ const sortedBlogs = blogs.sort(
                 }
             </section>
         </main>
-        <Footer client:load />
-    </body>
-</html>
+</SiteLayout>
 <style>
     :global(*) {
         box-sizing: border-box;

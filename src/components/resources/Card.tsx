@@ -33,14 +33,16 @@ export default function Card({
                 toast.error("Please enter a valid email address");
                 return;
             }
-            setIsSubmitting(false);
+            setIsSubmitting(true);
             await sendDiscordMessage(
                 `someone with email ${email} has requested the resourse ${resource.title}`,
                 "notification",
             );
-            setIsSubmitting(true);
         } catch (error) {
             toast("There was an error downloading the book try again later");
+        } finally {
+          setIsSubmitting(false);
+          setEmail("");
         }
     };
 
@@ -53,6 +55,10 @@ export default function Card({
                 <div className="flex justify-center">
                     <img
                         src={resource.image.src}
+                        width={resource.image.width}
+                        height={resource.image.height}
+                        loading="lazy"
+                        decoding="async"
                         alt={resource.title}
                         className="w-full max-w-xs lg:max-w-sm h-auto rounded-xl object-contain"
                     />

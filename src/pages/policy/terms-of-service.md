@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/PolicyLayout.astro
 title: "Terms of Service"
+description: "Read the terms that govern use of WhiteOwl’s website, course platform and related services."
 date: "2025-09-16"
 excerpt: "Terms and condition for using buisnesstools"
 ---

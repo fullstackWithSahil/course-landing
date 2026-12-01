@@ -1,27 +1,35 @@
 ---
+import SiteLayout from "./SiteLayout.astro";
+import { breadcrumbs } from "@/lib/seo";
+import "@/styles/blog.css";
+
 const { frontmatter } = Astro.props;
-import PublicNavbar from "@/components/landingPage/PublicNavbar"; 
-import Footer from "@/components/landingPage/Footer"; 
-import "@/styles/extra.css"
-import "@/styles/blog.css"
+const { title, description, image, date } = frontmatter;
+const author = { "@type": "Organization", name: "WhiteOwl", url: new URL("/about-us/", Astro.site).href };
+const pathname = Astro.url.pathname.replace(/\/?$/, "/");
+const schema = [
+    {
+        "@type": "BlogPosting",
+        headline: title,
+        description,
+        author,
+        publisher: author,
+        datePublished: date,
+        image: new URL(image ?? "/og-image.png", Astro.site).href,
+        mainEntityOfPage: new URL(pathname, Astro.site).href,
+    },
+    breadcrumbs(Astro.site!, [["WhiteOwl", "/"], ["Blog", "/blog/"], [title, pathname]]),
+];
 ---
-
-
-<html>
-    <head>
-        <title>{frontmatter.title}</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta charset="utf-8" />
-    </head>
-    <body>
-        <PublicNavbar client:load/>
-        <article class="blog-content max-w-3xl mx-auto px-4 py-8 font-serif">
+<SiteLayout title={title} description={description} image={image} type="article" schema={schema}>
+    <main>
+        <article class="blog-content mx-auto max-w-3xl px-4 py-8 font-serif">
             <header class="mb-8">
-                <h1 class="text-4xl font-bold mb-4">{frontmatter.title}</h1>
-                <time class="text-gray-600">{frontmatter.date}</time>
+                <nav aria-label="Breadcrumb"><a href="/">WhiteOwl</a> / <a href="/blog/">Blog</a></nav>
+                <h1 class="mb-4 text-4xl font-bold">{title}</h1>
+                <p><time datetime={date}>{date}</time> · <a href="/about-us/">WhiteOwl</a></p>
             </header>
             <slot />
         </article>
-        <Footer/>
-    </body>
-</html>
+    </main>
+</SiteLayout>

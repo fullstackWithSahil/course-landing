@@ -71,7 +71,7 @@ export default function CoursesPage() {
                             </strong>
                         </p>
                         <p className="text-lg leading-relaxed">
-                            With Whitewowl, you get a professional course
+                            With WhiteOwl, you get a professional course
                             platform that's intuitive to use but powerful enough
                             to deliver exceptional learning experiences.
                         </p>
@@ -154,7 +154,9 @@ export default function CoursesPage() {
                         <div className="rounded-2xl col-start-3 col-end-6 aspect-square flex items-center justify-center">
                             <img
                                 src="https://assets.trywhiteowl.com/landingpage/course-builder.png"
-                                alt="course-builder"
+                                alt="WhiteOwl course builder showing modules and lessons"
+                                loading="lazy"
+                                decoding="async"
                                 className="w-full my-auto"
                             />
                         </div>
@@ -413,7 +415,7 @@ export default function CoursesPage() {
                             Ready to Launch Your First Course?
                         </h2>
                         <p className="text-xl text-slate-300 leading-relaxed mb-8">
-                            Join thousands of creators who trust Whitewowl
+                            Get help setting up your branded course website with WhiteOwl
                             to deliver exceptional learning experiences
                         </p>
                     </div>

@@ -1,0 +1,17 @@
+---
+import DefaultHead from "@astrojs/starlight/components/Head.astro";
+import JsonLd from "@/components/JsonLd.astro";
+import { breadcrumbs, faqSchema } from "@/lib/seo";
+import { courseQuestions } from "@/lib/courseQuestions";
+
+const { entry } = Astro.locals.starlightRoute;
+const pathname = Astro.url.pathname.replace(/\/?$/, "/");
+const schema = pathname.startsWith("/docs/") && pathname !== "/docs/"
+    ? [breadcrumbs(Astro.site!, [["WhiteOwl", "/"], ["Documentation", "/docs/"], [entry.data.title, pathname]])]
+    : [];
+const faq = pathname === "/docs/course/questions/" ? [faqSchema(courseQuestions)] : [];
+---
+<DefaultHead />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<JsonLd items={[...schema, ...faq]} />

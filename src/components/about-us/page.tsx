@@ -12,10 +12,10 @@ export default function AboutUsPage() {
 
 				<div className="max-w-5xl mx-auto relative z-10 text-center">
 					<div className="inline-block bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
-						<span className="text-sm font-semibold text-white">About Whiteowl</span>
+						<span className="text-sm font-semibold text-white">About WhiteOwl</span>
 					</div>
 					<h1 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
-						Your Education Business Deserves Better Than Generic
+						About WhiteOwl
 					</h1>
 					<p className="text-xl md:text-2xl text-slate-300 leading-relaxed">
 						We're not just another SaaS platform. We're a Partner-as-a-Service committed to your success.
@@ -34,7 +34,7 @@ export default function AboutUsPage() {
 							These generic solutions don't just look outdated—<strong>they actively hurt your SEO and credibility.</strong>
 						</p>
 						<p className="text-lg leading-relaxed">
-							At Whitewowl, we believe your expertise deserves a professional online presence that reflects the quality of your content.
+							At WhiteOwl, we believe your expertise deserves a professional online presence that reflects the quality of your content.
 						</p>
 						<p className="text-lg leading-relaxed">
 							We deliver <strong>hand-coded, SEO-optimized websites</strong> with designs personalized to your brand.
@@ -58,28 +58,17 @@ export default function AboutUsPage() {
 				</div>
 			</section>
 
-			{/* Comparison Visual */}
-			<section className="py-16 px-6 bg-slate-50">
-				<div className="max-w-6xl mx-auto">
-					<div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl p-8 flex items-center justify-center aspect-video">
-						<p className="text-white/60 text-center px-6 max-w-3xl">
-							[Split-screen comparison image: Left side shows a generic Kajabi/Teachable template with stock photos, basic layout, and dated design elements (label: "Cookie-Cutter Platforms"). Right side shows a stunning custom-designed course platform with branded colors, modern UI, professional photography, smooth animations (label: "Whitewowl Custom Design"). Include subtle UI elements like course cards, navigation, and metrics.]
-						</p>
-					</div>
-				</div>
-			</section>
-
 			{/* Who We Are */}
 			<section className="py-20 px-6 bg-white">
 				<div className="max-w-6xl mx-auto">
-					<div className="grid lg:grid-cols-2 gap-16 items-center">
+					<div className="max-w-4xl mx-auto">
 						<div>
 							<h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
 								Who We Are
 							</h2>
 							<div className="space-y-6 text-lg text-slate-700 leading-relaxed">
 								<p>
-									<strong className="text-slate-900">Whitewowl is a passionate two-person team</strong> with a big dream: empowering knowledge creators to build thriving online businesses.
+									<strong className="text-slate-900">WhiteOwl is a passionate two-person team</strong> with a big dream: empowering knowledge creators to build thriving online businesses.
 								</p>
 								<p>
 									We understand that starting a course or community isn't just about learning software—<strong className="text-slate-900">it's about building a sustainable business.</strong> And that journey can feel overwhelming.
@@ -88,12 +77,6 @@ export default function AboutUsPage() {
 									That's why we're not just another SaaS platform. We're a Partner-as-a-Service.
 								</p>
 							</div>
-						</div>
-
-						<div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl aspect-square flex items-center justify-center p-8">
-							<p className="text-white/60 text-center">
-								[Warm, friendly photo of the two founders working together. Modern home office in India with natural lighting. One person reviewing design mockups on a large monitor, another on a laptop with code visible. Include plants, books, coffee cups—create an approachable, passionate, hardworking vibe. Both should look focused but happy. Casual professional attire.]
-							</p>
 						</div>
 					</div>
 				</div>
@@ -151,7 +134,7 @@ export default function AboutUsPage() {
 
 					<div className="text-center">
 						<div className="inline-block bg-white/20 backdrop-blur-sm px-8 py-6 rounded-2xl border border-white/30">
-							<p className="text-lg font-semibold mb-2">Every Whitewowl client gets:</p>
+							<p className="text-lg font-semibold mb-2">Every WhiteOwl client gets:</p>
 							<p className="text-2xl md:text-3xl font-bold">Free Consultancy & Resources</p>
 							<p className="text-indigo-200 mt-2 italic">Because when you win, we win.</p>
 						</div>

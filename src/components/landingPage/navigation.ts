@@ -1,13 +1,13 @@
 export const navigation = [
-    {
-        title: "Free tools",
-        links: [
-            {
-                title: "Course-outline-generator",
-                link: "/course-outline-generator",
-            },
-        ],
-    },
+    // {
+    //     title: "Free tools",
+    //     links: [
+    //         {
+    //             title: "Course-outline-generator",
+    //             link: "/course-outline-generator",
+    //         },
+    //     ],
+    // },
     {
         title: "Products",
         links: [
@@ -51,13 +51,13 @@ export const navigation = [
             // {title:"Corsera vs WhiteOwl",link:"/blog/corsera-vs-whiteowl"},
         ],
     },
-    {
-        title: "About us",
-        links: [
-            { title: "About us", link: "/about-us" },
-            { title: "Why we exist", link: "/blog/why-we-exist" },
-        ],
-    },
+    // {
+    //     title: "About us",
+    //     links: [
+    //         { title: "About us", link: "/about-us" },
+    //         { title: "Why we exist", link: "/blog/why-we-exist" },
+    //     ],
+    // },
 ];
 
 export const pricingStyles =

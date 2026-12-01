@@ -3,8 +3,6 @@ title: Email Templates
 description: A guide on creating and managing dynamic email templates in the Courses dashboard.
 ---
 
-# 📧 Email Template Builder
-
 The **Templates** feature allows you to create reusable email structures for your students or leads. By using dynamic variables, you can personalize each message automatically.
 
 ---

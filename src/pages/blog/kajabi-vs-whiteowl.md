@@ -1,12 +1,13 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Kajabi vs WhiteOwl"
+title: "Kajabi Alternative: WhiteOwl Pricing and Features"
 date: "2025-09-16"
-excerpt: "A detailed comparision between kajabi and teachable"
+image: "https://assets.trywhiteowl.com/kajabi-vs-whiteowl.png"
+description: "Compare Kajabi and WhiteOwl for course hosting, transaction fees, community features and hands-on website setup."
 ---
-![Kajabi vs Teachable](https://assets.trywhiteowl.com/kajabi-vs-whiteowl.png)
+![Kajabi vs WhiteOwl: Features, Pricing and Support](https://assets.trywhiteowl.com/kajabi-vs-whiteowl.png)
 
-# WhiteOwl vs. Kajabi: Choose a Partner, Not Just a Platform
+## WhiteOwl vs. Kajabi: Choose a Partner, Not Just a Platform
 
 Starting an online course business is hard. It's not just about a website and a video player — you also need to set up workspaces, integrate payment providers, get approved by Google, configure Google Search Console, write legal pages, and handle a dozen other details most course creators never anticipated.
 
@@ -89,7 +90,7 @@ Building a community around your course drives engagement, boosts completion rat
 |  | **Kajabi** | **WhiteOwl** |
 | --- | --- | --- |
 | Included with course | Counts as a separate "product" | Included free, doesn't count toward your product limit |
-| Plan requirement | Requires the $179/month Growth plan (not available on the $89/month Basic plan) | Included on every plan |
+| Plan requirement | [Live cohort courses are listed on Growth](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing) | Included on every plan |
 | Organization | Single group chat, limited organization | Topic-based channels for organized discussion |
 | Voice chat | Included | In development (text and file sharing available now) |
 | Additional communities | Requires creating another "product" | Available via a Pro Community add-on ($20/month), or standalone for $20/month if you just want the community |
@@ -189,4 +190,4 @@ We built WhiteOwl on a simple belief: course creators deserve more than just sof
 
 3. **Switching from Kajabi?** Take advantage of our special migration offer — we'll handle your entire migration for free, including content transfer, design, and setup
 
-Have questions? Our support team is standing by, with most responses within 60 minutes. **[Contact us now →]**
+Have questions? Our support team is standing by, with most responses within 60 minutes. **[support@trywhiteowl.com](mailto:support@trywhiteowl.com)**

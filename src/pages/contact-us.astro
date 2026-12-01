@@ -1,31 +1,9 @@
 ---
-import Footer from "@/components/landingPage/Footer";
-import PublicNavbar from "@/components/landingPage/PublicNavbar";
-import Page from "@/components/contact-us/Page"
-import "@/styles/extra.css";
+import SiteLayout from "@/layouts/SiteLayout.astro";
+import Page from "@/components/contact-us/Page";
 ---
 
-<tshtml>
-    <html lang="en">
-        <head>
-            <meta charset="UTF-8" />
-            <meta
-                name="viewport"
-                content="width=device-width, initial-scale=1.0"
-            />
-            <title>
-                Courses - Launch Your Online Course Without Touching Tech
-            </title>
-            <meta
-                name="description"
-                content="We build your website, host your course, and help you grow. Your technical partner in course creation."
-            />
-            <link rel="icon" type="image/png" href="/favicon.svg" />
-        </head>
-        <body class="bg-white text-slate-900 antialiased">
-            <PublicNavbar client:load />
-            <Page/>
-            <Footer />
-        </body>
-    </html>
-</tshtml>
+<SiteLayout title="Contact WhiteOwl – Talk to Our Team" description="Contact WhiteOwl for help choosing a plan, launching a course, setting up payments or moving your existing course website.">
+    <Page client:load />
+    <aside class="mx-auto max-w-4xl px-4 py-10 [&_a]:underline">Preparing to launch? Tell us what you teach, where your course is hosted today and when you want to launch. For help with an existing site, include your site URL and the step where you got stuck. <a href="/docs/">Browse the setup guides</a>.</aside>
+</SiteLayout>

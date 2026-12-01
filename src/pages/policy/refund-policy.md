@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/PolicyLayout.astro
 title: "Refund policy"
+description: "Read WhiteOwl’s refund policy, including how to request a refund and what terms apply."
 date: "2025-09-16"
 excerpt: "Terms and condition for using buisnesstools"
 ---

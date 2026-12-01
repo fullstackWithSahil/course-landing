@@ -160,19 +160,6 @@ export default function PartnerSection() {
 							<p className="text-slate-300">Successful Creators</p>
 						</div> */}
                     </div>
-
-                    {/* <div className="mt-12 text-center border-t border-slate-700 pt-8">
-						<p className="text-xl text-slate-300 mb-6 italic">
-							"This isn't just a platform—it's like having a co-founder who actually cares about your success."
-						</p>
-						<div className="flex items-center justify-center space-x-3">
-							<div className="w-12 h-12 bg-linear-to-br from-indigo-400 to-purple-400 rounded-full"></div>
-							<div className="text-left">
-								<p className="font-semibold">Sarah Mitchell</p>
-								<p className="text-slate-400 text-sm">Course Creator, $250K+ Revenue</p>
-							</div>
-						</div>
-					</div> */}
                 </div>
 
                 {/* Bottom CTA */}
