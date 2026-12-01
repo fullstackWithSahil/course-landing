@@ -1,31 +1,8 @@
 ---
+import SiteLayout from "@/layouts/SiteLayout.astro";
 import Page from "@/components/digital-products/page";
-import Footer from "@/components/landingPage/Footer";
-import PublicNavbar from "@/components/landingPage/PublicNavbar";
-import "@/styles/extra.css";
 ---
 
-<tshtml>
-    <html lang="en">
-        <head>
-            <meta charset="UTF-8" />
-            <meta
-                name="viewport"
-                content="width=device-width, initial-scale=1.0"
-            />
-            <title>
-                Courses - Launch Your Online Course Without Touching Tech
-            </title>
-            <meta
-                name="description"
-                content="We build your website, host your course, and help you grow. Your technical partner in course creation."
-            />
-            <link rel="icon" type="image/png" href="/favicon.svg" />
-        </head>
-        <body class="bg-white text-slate-900 antialiased">
-            <PublicNavbar client:load />
-            <Page />
-            <Footer />
-        </body>
-    </html>
-</tshtml>
+<SiteLayout title="Sell Ebooks, Templates and Downloads | WhiteOwl" description="Sell ebooks, templates and downloads from your own branded storefront, with instant delivery, bundles and upsells.">
+    <Page />
+</SiteLayout>

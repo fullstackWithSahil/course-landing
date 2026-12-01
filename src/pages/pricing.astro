@@ -1,31 +1,33 @@
 ---
-import Footer from "@/components/landingPage/Footer";
-import PublicNavbar from "@/components/landingPage/PublicNavbar";
-import Page from "@/components/pricing/page"
-import "@/styles/extra.css";
+import SiteLayout from "@/layouts/SiteLayout.astro";
+import Page from "@/components/pricing/page";
+const schema = [{
+    "@type": "SoftwareApplication",
+    name: "WhiteOwl",
+    url: new URL("/pricing/", Astro.site).href,
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Web",
+    offers: [
+        { name: "Basic", price: 70, description: "Per month" },
+        { name: "Pro", price: 120, description: "Per month" },
+        { name: "Pay as you go", price: 2, description: "Per student" },
+    ].map(offer => ({ "@type": "Offer", priceCurrency: "USD", ...offer })),
+}];
 ---
 
-<tshtml>
-    <html lang="en">
-        <head>
-            <meta charset="UTF-8" />
-            <meta
-                name="viewport"
-                content="width=device-width, initial-scale=1.0"
-            />
-            <title>
-                Courses - Launch Your Online Course Without Touching Tech
-            </title>
-            <meta
-                name="description"
-                content="We build your website, host your course, and help you grow. Your technical partner in course creation."
-            />
-            <link rel="icon" type="image/png" href="/favicon.svg" />
-        </head>
-        <body class="bg-white text-slate-900 antialiased">
-            <PublicNavbar client:load />
-            <Page client:load/>
-            <Footer />
-        </body>
-    </html>
-</tshtml>
+<SiteLayout title="WhiteOwl Pricing – From $70/mo or $2 per Student" description="Compare WhiteOwl Basic, Pro and Pay-as-you-go plans for video hosting, custom domains, certificates and email." schema={schema}>
+    <Page client:load />
+    <section class="mx-auto max-w-4xl space-y-5 px-4 py-12 [&_a]:underline">
+        <h2 class="text-3xl font-bold">What WhiteOwl sets up for you</h2>
+        <p>We help you design and set up a branded course website, connect your custom domain and configure a payment gateway. You bring the course material and decide what students pay. Once your site is ready, you can upload lessons, update your offer and manage enrollments through the dashboard.</p>
+
+        <h2 class="text-2xl font-bold">Compare course platform costs</h2>
+        <p>WhiteOwl Basic costs $70 per month, Pro costs $120 per month, and pay-as-you-go costs $2 per student. <a href="https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing">Kajabi Kickstarter</a> lists $89 per month and limits you to one product. <a href="https://www.teachable.com/pricing">Teachable Starter</a> pairs a subscription with a 7.5% transaction fee. Compare payment processing charges, plan limits and the time you expect to spend setting up your site.</p>
+        <p>Read the <a href="/blog/kajabi-vs-whiteowl/">Kajabi comparison</a> and the <a href="/blog/teachable-vs-whiteowl/">Teachable comparison</a> for a look at hosting, communities and launch support.</p>
+
+        <h2 class="text-2xl font-bold">Pricing questions</h2>
+        <details><summary class="cursor-pointer font-semibold">Which plan makes sense for a first course?</summary><p class="mt-2">Estimate the number of students you expect to enroll and multiply it by $2 to compare pay-as-you-go with the $70 Basic monthly fee. At 35 students, the two platform charges are equal. Check the plan features and billing periods before deciding.</p></details>
+        <details><summary class="cursor-pointer font-semibold">Can I use my own domain?</summary><p class="mt-2">Yes. All three plans support a custom domain, and our team can help you connect it.</p></details>
+        <details><summary class="cursor-pointer font-semibold">How do I accept payments?</summary><p class="mt-2">Connect a supported payment gateway. See the <a href="/docs/payments/getting-started/">payment setup guide</a> for your options, and check your provider’s fees when budgeting.</p></details>
+    </section>
+</SiteLayout>

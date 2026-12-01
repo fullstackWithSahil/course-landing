@@ -1,0 +1,17 @@
+---
+import { Image } from "astro:assets";
+import faqImage from "@/assets/FAQ.png";
+import { faqs } from "@/lib/faq";
+---
+<section class="bg-white py-20 md:grid md:grid-cols-3">
+    <Image src={faqImage} width={640} format="webp" alt="Illustration of a person considering frequently asked questions" class="h-auto w-full object-cover" />
+    <div class="col-span-2 mx-auto w-full max-w-3xl px-4">
+        <h2 class="mb-8 text-center text-3xl font-bold">Frequently asked questions</h2>
+        {faqs.map(({ question, answer }) => (
+            <details name="home-faq" class="mb-4 rounded-lg border">
+                <summary class="cursor-pointer p-4 font-semibold">{question}</summary>
+                <p class="border-t bg-gray-50 p-4 text-gray-700">{answer}</p>
+            </details>
+        ))}
+    </div>
+</section>

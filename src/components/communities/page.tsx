@@ -115,6 +115,9 @@ export default function CommunitiesPage() {
                             src={
                                 "https://assets.trywhiteowl.com/blog/kajabi-vs-buisnesstools/chat-ui.png"
                             }
+                            alt="WhiteOwl community chat with topic channels and messages"
+                            loading="lazy"
+                            decoding="async"
                             className="w-full"
                         />
                     </div>

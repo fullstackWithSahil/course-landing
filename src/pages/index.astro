@@ -1,36 +1,33 @@
 ---
-import PublicNavbar from "../components/landingPage/PublicNavbar";
+import SiteLayout from "@/layouts/SiteLayout.astro";
 import Hero from "../components/landingPage/Hero";
 import Products from "../components/landingPage/Products";
 import PartnerSection from "../components/landingPage/Partner";
-import Faq from "../components/landingPage/Faq";
+import Faq from "../components/landingPage/Faq.astro";
 import Leadmagnet from "../components/landingPage/Leadmagnet";
-import TrustSection from "../components/landingPage/TrustSection";
 import ResourcesCTA from "../components/landingPage/ResourcesCTA";
-import Footer from "../components/landingPage/Footer";
-import "../styles/extra.css";
+import { getImage } from "astro:assets";
+import consultancy from "@/assets/consultancy.png";
+import { faqs } from "@/lib/faq";
+import { faqSchema } from "@/lib/seo";
+
+const image = await getImage({ src: consultancy, width: 900, format: "webp" });
+const url = Astro.site!.href;
+const organization = url + "#organization";
+const schema = [
+    { "@type": "Organization", "@id": organization, name: "WhiteOwl", url, logo: new URL("/whiteowl-logo.png", url).href },
+    { "@type": "WebSite", name: "WhiteOwl", url, publisher: { "@id": organization } },
+    faqSchema(faqs),
+];
 ---
 
-<!tshtml>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Courses - Launch Your Online Course Without Touching Tech</title>
-    <meta name="description" content="We build your website, host your course, and help you grow. Your technical partner in course creation." />
-    <link rel="icon" type="image/png" href="/favicon.svg" />
-  </head>
-  <body class="bg-white text-slate-900 antialiased">
-    <PublicNavbar client:load />
+<SiteLayout title="WhiteOwl – Launch Your Online Course Without Tech Hassle" description="We build your course website, host your videos, help set up payments and support your launch. Book a free strategy call." schema={schema}>
     <main>
-      <Hero client:load />
-      <TrustSection />
+      <Hero />
       <PartnerSection />
       <Products />
       <ResourcesCTA />
-      <Leadmagnet client:visible />
-      <Faq client:visible />
+      <Leadmagnet client:visible image={{ src: image.src, width: image.attributes.width, height: image.attributes.height }} />
+      <Faq />
     </main>
-    <Footer />
-  </body>
-</html>
+</SiteLayout>

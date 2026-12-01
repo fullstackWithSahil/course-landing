@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Why we exist"
+title: "Why WhiteOwl Exists"
 date: "2025-08-16"
-excerpt: "Why we exist, our vision and mission and how we plan to help content creators"
+description: "Learn why WhiteOwl builds course websites and helps creators with the technical work of launching an online course."
 ---
 
-# Our Manifesto: Why We Exist
+## Our Manifesto: Why We Exist
 
 ## The Creator's Dilemma
 

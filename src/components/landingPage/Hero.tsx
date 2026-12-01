@@ -15,12 +15,6 @@ export default function Hero() {
                 <div className="grid lg:grid-cols-2 gap-12 items-center">
                     {/* Left side - Content */}
                     <div className="space-y-8">
-                        {/* Badge */}
-                        {/* <div className="inline-flex items-center space-x-2 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-indigo-200 shadow-sm">
-							<Sparkles className="w-4 h-4 text-indigo-600" />
-							<span className="text-sm font-semibold text-indigo-700">Trusted by 5,000+ Course Creators</span>
-						</div> */}
-
                         {/* Main headline */}
                         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-slate-900 leading-tight">
                             Launch Your{" "}
@@ -98,58 +92,6 @@ export default function Hero() {
                                         <div className="h-16 bg-white/80 rounded-lg"></div>
                                         <div className="h-16 bg-white/80 rounded-lg"></div>
                                         <div className="h-16 bg-white/80 rounded-lg"></div>
-                                    </div>
-                                </div>
-                                <div className="grid grid-cols-3 gap-3">
-                                    <div className="h-20 bg-linear-to-br from-indigo-400 to-indigo-500 rounded-lg flex items-center justify-center text-white font-bold text-2xl">
-                                        348
-                                        <span className="text-xs ml-1">
-                                            students
-                                        </span>
-                                    </div>
-                                    <div className="h-20 bg-linear-to-br from-purple-400 to-purple-500 rounded-lg flex items-center justify-center text-white font-bold text-2xl">
-                                        12
-                                        <span className="text-xs ml-1">
-                                            courses
-                                        </span>
-                                    </div>
-                                    <div className="h-20 bg-linear-to-br from-pink-400 to-pink-500 rounded-lg flex items-center justify-center text-white font-bold text-2xl">
-                                        $24K
-                                    </div>
-                                </div>
-                            </div>
-
-                            {/* Floating card - Revenue */}
-                            <div className="absolute -top-6 -right-6 bg-white rounded-xl shadow-xl p-4 border border-slate-200 animate-float">
-                                <div className="flex items-center space-x-3">
-                                    <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
-                                        <span className="text-2xl">💰</span>
-                                    </div>
-                                    <div>
-                                        <p className="text-xs text-slate-500 font-medium">
-                                            Monthly Revenue
-                                        </p>
-                                        <p className="text-lg font-bold text-slate-900">
-                                            $24,580
-                                        </p>
-                                        <p className="text-xs text-green-600">
-                                            ↑ 23% this month
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            {/* Floating card - New Student */}
-                            <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl p-4 border border-slate-200 animate-float animation-delay-2000">
-                                <div className="flex items-center space-x-3">
-                                    <div className="w-10 h-10 bg-indigo-500 rounded-full"></div>
-                                    <div>
-                                        <p className="text-sm font-semibold text-slate-900">
-                                            New Student Enrolled!
-                                        </p>
-                                        <p className="text-xs text-slate-500">
-                                            Advanced Marketing Course
-                                        </p>
                                     </div>
                                 </div>
                             </div>

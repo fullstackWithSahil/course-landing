@@ -1,11 +1,11 @@
-import consultancy from "@/assets/consultancy.png";
+
 import { Input } from "../ui/input";
 import { useState } from "react";
 import { toast } from "sonner";
 import sendDiscordMessage from "@/lib/discord";
 import { Calendar, ArrowRight } from "lucide-react";
 
-export default function Leadmagnet() {
+export default function Leadmagnet({ image }: { image: { src: string; width: number; height: number } }) {
     const [email, setEmail] = useState("");
     const [isLoading, setIsLoading] = useState(false);
 
@@ -58,7 +58,9 @@ export default function Leadmagnet() {
                         <div className="relative">
                             <div className="absolute inset-0 bg-white/20 rounded-3xl blur-2xl"></div>
                             <img
-                                src={typeof consultancy === "string" ? consultancy : consultancy.src}
+                                {...image}
+                                loading="lazy"
+                                decoding="async"
                                 alt="Free Consultancy - Course Creation Expert"
                                 className="relative rounded-2xl shadow-2xl w-full max-w-[600px] h-auto"
                             />

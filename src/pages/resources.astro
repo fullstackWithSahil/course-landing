@@ -1,31 +1,9 @@
 ---
+import SiteLayout from "@/layouts/SiteLayout.astro";
 import Page from "@/components/resources/page.astro";
-import Footer from "@/components/landingPage/Footer";
-import PublicNavbar from "@/components/landingPage/PublicNavbar";
-import "@/styles/extra.css";
 ---
 
-<tshtml>
-    <html lang="en">
-        <head>
-            <meta charset="UTF-8" />
-            <meta
-                name="viewport"
-                content="width=device-width, initial-scale=1.0"
-            />
-            <title>
-                Courses - Launch Your Online Course Without Touching Tech
-            </title>
-            <meta
-                name="description"
-                content="We build your website, host your course, and help you grow. Your technical partner in course creation."
-            />
-            <link rel="icon" type="image/png" href="/favicon.svg" />
-        </head>
-        <body class="bg-white text-slate-900 antialiased">
-            <PublicNavbar client:load />
-            <Page />
-            <Footer />
-        </body>
-    </html>
-</tshtml>
+<SiteLayout title="Free Resources for Course Creators | WhiteOwl" description="Get WhiteOwl’s free course launch guide, then use our tools to plan your course title, price and enrollment goals.">
+    <Page />
+    <aside class="mx-auto max-w-4xl px-4 py-10 [&_a]:underline">Use the launch guide to validate your idea and outline your lessons. Read the <a href="/blog/how-to-create-an-online-course/">course creation guide</a> to scope your first course, then estimate how many students you need with the <a href="/course-price-calculator/">course price calculator</a>.</aside>
+</SiteLayout>

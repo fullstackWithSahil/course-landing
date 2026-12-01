@@ -10,14 +10,8 @@ export default defineConfig({
     site: "https://trywhiteowl.com",
     integrations: [
         starlight({
-            title: "whitewowl",
-            social: [
-                {
-                    icon: "github",
-                    label: "GitHub",
-                    href: "https://github.com/withastro/starlight",
-                },
-            ],
+            title: "WhiteOwl Docs",
+            components: { Head: "./src/components/DocsHead.astro" },
             sidebar: [
                 {
                     label: "Uploading a course",

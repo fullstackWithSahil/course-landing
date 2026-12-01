@@ -11,9 +11,9 @@ export default function Page() {
             <section id="pricing" className="py-20 bg-blue-50">
                 <div className="max-w-7xl mx-auto px-4">
                     {/* Section Header */}
-                    <h2 className="text-4xl font-bold text-center text-gray-800 mb-8">
-                        Choose the Plan That&apos;s Right for You
-                    </h2>
+                    <h1 className="text-4xl font-bold text-center text-gray-800 mb-8">
+                        WhiteOwl Pricing Plans
+                    </h1>
 
                     {/* Subtitle */}
                     <p className="text-xl text-center text-gray-600 mb-8">

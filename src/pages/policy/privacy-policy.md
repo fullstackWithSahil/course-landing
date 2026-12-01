@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/PolicyLayout.astro
 title: "Privacy policy"
+description: "Read how WhiteOwl collects, uses and protects personal information and how to contact us about privacy."
 date: "2025-09-16"
 excerpt: "Terms and condition for using Whiteowl"
 ---

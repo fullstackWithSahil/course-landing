@@ -4,13 +4,13 @@ export default function Footer() {
             <div className="max-w-7xl mx-auto px-4">
                 <div className="grid md:grid-cols-3 grid-cols-1 gap-8">
                     <div>
-                        <h3 className="text-xl font-bold text-white mb-4">
+                        <p className="text-xl font-bold text-white mb-4">
                             Policies
-                        </h3>
+                        </p>
                         <ul className="space-y-2">
                             <li>
                                 <a
-                                    href="/contact-us"
+                                    href="/contact-us/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Contact Us
@@ -18,7 +18,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="/policy/privacy-policy"
+                                    href="/policy/privacy-policy/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Privacy Policy
@@ -26,7 +26,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="/policy/terms-of-service"
+                                    href="/policy/terms-of-service/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Terms of Service
@@ -34,7 +34,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="/policy/refund-policy"
+                                    href="/policy/refund-policy/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Refund Policy
@@ -43,13 +43,13 @@ export default function Footer() {
                         </ul>
                     </div>
                     <div>
-                        <h3 className="text-xl font-bold text-white mb-4">
+                        <p className="text-xl font-bold text-white mb-4">
                             Product
-                        </h3>
+                        </p>
                         <ul className="space-y-2">
                             <li>
                                 <a
-                                    href="#features"
+                                    href="/courses/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Features
@@ -57,7 +57,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="/pricing"
+                                    href="/pricing/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Pricing
@@ -65,7 +65,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="/blog"
+                                    href="/blog/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Blogs
@@ -73,7 +73,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="/resources"
+                                    href="/resources/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Resources
@@ -82,13 +82,13 @@ export default function Footer() {
                         </ul>
                     </div>
                     <div>
-                        <h4 className="text-xl font-bold text-white mb-4">
+                        <p className="text-xl font-bold text-white mb-4">
                             Support
-                        </h4>
+                        </p>
                         <ul className="space-y-2">
                             <li>
                                 <a
-                                    href="/contact-us"
+                                    href="/contact-us/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Help Center
@@ -96,7 +96,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="https://trywhiteowl.com/docs/course/getting-started/"
+                                    href="/docs/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Documentation
@@ -104,7 +104,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <a
-                                    href="/contact-us"
+                                    href="/contact-us/"
                                     className="hover:text-white focus:text-white focus:outline-none"
                                 >
                                     Contact Us
@@ -113,6 +113,12 @@ export default function Footer() {
                         </ul>
                     </div>
                 </div>
+                <p className="mt-8 flex flex-wrap gap-4 text-sm">
+                    <span>Compare</span>
+                    <a href="/blog/kajabi-vs-whiteowl/">Kajabi</a>
+                    <a href="/blog/teachable-vs-whiteowl/">Teachable</a>
+                    <a href="/blog/udemy-vs-whiteowl/">Udemy</a>
+                </p>
                 <div className="border-t border-gray-800 mt-12 pt-8 text-sm text-center">
                     © {new Date().getFullYear()} WhiteOwl. All rights
                     reserved.
