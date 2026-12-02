@@ -2,10 +2,10 @@
 layout: ../../layouts/BlogLayout.astro
 title: "Kajabi Alternative: WhiteOwl Pricing and Features"
 date: "2025-09-16"
-image: "https://assets.trywhiteowl.com/kajabi-vs-whiteowl.png"
+image: "https://assets.trywhiteowl.com/kajabi-vs-whiteowl.webp"
 description: "Compare Kajabi and WhiteOwl for course hosting, transaction fees, community features and hands-on website setup."
 ---
-![Kajabi vs WhiteOwl: Features, Pricing and Support](https://assets.trywhiteowl.com/kajabi-vs-whiteowl.png)
+![Kajabi vs WhiteOwl: Features, Pricing and Support](https://assets.trywhiteowl.com/kajabi-vs-whiteowl.webp)
 
 ## WhiteOwl vs. Kajabi: Choose a Partner, Not Just a Platform
 
@@ -65,7 +65,10 @@ Every WhiteOwl customer gets a dedicated professional web designer and developer
 
 - **True uniqueness** — need custom animations, interactive elements, or specific functionality? We build it. No templates, no blocks required.
 
-*[Insert PageSpeed Insights comparison screenshot: a WhiteOwl-built site vs. a real teacher's Kajabi site]*
+### Kajabi website performance
+![Kajabi site performance](https://assets.trywhiteowl.com/kajabi-SEO-performace.webp)
+### Whiteowl website performance
+![Whiteowl site performance](https://assets.trywhiteowl.com/whiteOwl-SEO-performance.webp)
 
 ---
 

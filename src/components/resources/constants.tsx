@@ -1,4 +1,4 @@
-import LeadmagnetImg from "@/assets/leadMagnet.png"
+import LeadmagnetImg from "@/assets/leadMagnet.webp"
 
 export const resources = [
     {

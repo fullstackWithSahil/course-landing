@@ -2,10 +2,10 @@
 layout: ../../layouts/BlogLayout.astro
 title: "Udemy vs WhiteOwl: Selling Courses Online"
 date: "2025-11-07"
-image: "https://assets.trywhiteowl.com/udemy-vs-whiteowl.png"
+image: "https://assets.trywhiteowl.com/udemy-vs-whiteowl.webp"
 description: "Compare Udemy’s marketplace with your own WhiteOwl course site, including pricing control, revenue sharing and student relationships."
 ---
-![Udemy vs WhiteOwl: Selling Courses Online](https://assets.trywhiteowl.com/udemy-vs-whiteowl.png)
+![Udemy vs WhiteOwl: Selling Courses Online](https://assets.trywhiteowl.com/udemy-vs-whiteowl.webp)
 
 ## Philosophy
 

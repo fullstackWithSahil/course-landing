@@ -2,11 +2,11 @@
 layout: ../../layouts/BlogLayout.astro
 title: "Teachable Alternative: WhiteOwl Pricing and Features"
 date: "2025-09-16"
-image: "https://assets.trywhiteowl.com/teachable-vs-buisnesstools.png"
+image: "https://assets.trywhiteowl.com/teachable-vs-whiteowl.webp"
 description: "Compare Teachable and WhiteOwl for course hosting, platform fees, student communities and launch support."
 ---
 
-![Teachable vs WhiteOwl: Pricing and Features](https://assets.trywhiteowl.com/teachable-vs-buisnesstools.png)
+![Teachable vs WhiteOwl: Pricing and Features](https://assets.trywhiteowl.com/teachable-vs-whiteowl.webp)
 ## WhiteOwl vs. Teachable: Choose a Partner, Not Just a Platform
 
 Starting an online course business is hard. It's not just about a website and a video player — you also need to set up workspaces, integrate payment providers, get approved by Google, configure Google Search Console, write legal pages, and handle a dozen other details most course creators never anticipated.
@@ -57,6 +57,12 @@ Every WhiteOwl customer gets a dedicated professional web designer and developer
 - **Zero learning curve** — focus entirely on your course material
 - **Superior performance** — most of our hand-coded sites score 100% on Google PageSpeed Insights, and we guarantee a score above 90%
 - **True uniqueness** — need custom animations, interactive elements, or specific functionality? We build it. No templates, no blocks required.
+
+
+### Teachable website performance
+![Kajabi site performance](https://assets.trywhiteowl.com/kajabi-SEO-performace.webp)
+### Whiteowl website performance
+![Whiteowl site performance](https://assets.trywhiteowl.com/whiteOwl-SEO-performance.webp)
 
 ---
 
